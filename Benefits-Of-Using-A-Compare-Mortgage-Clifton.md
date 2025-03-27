@@ -25,6 +25,7 @@ When collaborating with another stakeholder, be prepared to provide proof of own
  
 If you have established a limited liability company, you might expect to receive both wages and dividends. A specialist mortgage lender, on the other hand, could promise to use your company's net earnings as collateral for the loan instead of just the money you've reported as taxable income.
 Neglecting to work with a licensed Bristol mortgage adviser carries with it the following risks:
+
 •Choosing the wrong mortgage for your circumstances.
 •Finding a lender who perceives your condition as unfavorable
 •Making a lender decision that doesn't work for the kind of property you're buying
