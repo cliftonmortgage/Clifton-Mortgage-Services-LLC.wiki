@@ -9,19 +9,19 @@ An expert mortgage broker can simplify a borrower's complicated revenue streams 
  
 Due to the many "vanilla mortgage" applications they get daily, their business often prioritizes providing generic mortgage packages to similar applicants in bulk.
 
-ONE WHO RUNS THEIR BUSINESS ALONE
+**ONE WHO RUNS THEIR BUSINESS ALONE**
  
 You get to keep every dime since you're your boss. Provide your mortgage lender with a SA302 as evidence of income in addition to paying income tax.
  
-Independent Contractor Or Worker
+**Independent Contractor Or Worker**
  
 Many companies likely have longer-term agreements with you. If you are applying for a mortgage and need to prove that you have contracts in the works, a specialist broker may help you with this.
  
-Working Together
+**Working Together**
  
 When collaborating with another stakeholder, be prepared to provide proof of ownership and financial success.
  
-Lending To A Limited Liability Company 
+**Lending To A Limited Liability Company **
  
 If you have established a limited liability company, you might expect to receive both wages and dividends. A specialist mortgage lender, on the other hand, could promise to use your company's net earnings as collateral for the loan instead of just the money you've reported as taxable income.
 Neglecting to work with a licensed Bristol mortgage adviser carries with it the following risks:
