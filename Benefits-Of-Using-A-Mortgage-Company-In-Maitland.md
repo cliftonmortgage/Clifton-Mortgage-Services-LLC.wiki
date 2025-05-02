@@ -2,7 +2,8 @@ _**Leverage refers to using debt to increase the potential return on investment.
 
 _**On the other hand, you'd have more disposable income to put toward savings or investments since mortgage payments are a modest percentage of your wage. You may take advantage of your homeownership prospects and be financially prepared with a mortgage.**_
 
-![image](https://github.com/user-attachments/assets/ce9b0adb-6ae7-4da5-8353-a817d0cec5f4)
+![IMAGE](https://github.com/user-attachments/assets/4cf9c757-de77-4c2f-a287-09e9ea0f28b1)
+
 
 A mortgage is the most significant debt most people will ever have, and it likely eats up a considerable chunk of your paycheck every month. Paying off your mortgage may, therefore, seem to be a no-brainer.
 
