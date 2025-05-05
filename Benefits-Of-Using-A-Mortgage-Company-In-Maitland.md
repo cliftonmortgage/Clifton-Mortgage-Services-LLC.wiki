@@ -27,6 +27,6 @@ One must prioritize customized attention while selecting a mortgage provider. Th
 
 **Quick Acquisition Of A Home**
 
-A [**Best Mortgage Lenders**](https://www.cliftonmortgagesolutions.com/) could make it easy for you to buy a property faster. A mortgage loan can allow you to close on a home far quicker if your income is reliable and acceptable.
+A [**Best Mortgage Lenders**](https://www.facebook.com/CliftonMortgage) could make it easy for you to buy a property faster. A mortgage loan can allow you to close on a home far quicker if your income is reliable and acceptable.
 
 The purchase price does not have to be paid to acquire a home. You may get a mortgage and pay off the remaining 70% of the property cost over 15 to 20 years if you have 30% equity and closing costs saved up. You can move into your new house with this financing.
